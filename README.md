@@ -5,7 +5,7 @@ WordPress plugin developer building tools that save developers time.
 **Lead WordPress Plugin Developer** at Developry
 **Expert WordPress Consultant** at Codeable
 
-## 🚀 What I Built
+## What I Built
 
 - **17 WordPress Products** used by 150,000+ developers
 - **196,000+ downloads** across all plugins
@@ -13,16 +13,16 @@ WordPress plugin developer building tools that save developers time.
 
 ### Featured Projects
 
-- 🔎 [Search & Replace for Elementor](https://searchreplaceplugin.com) - Utility for Elementor editor
-- 💿 [Media Library Recovery](https://mediarecoveryplugin.com) - Disaster recovery
-- 🤖 [ACF Copilot](https://www.developry.com/plugins/acf-copilot/) - AI-powered ACF development
+- [Search & Replace for Elementor](https://searchreplaceplugin.com) - Utility for Elementor editor
+- [Media Library Recovery](https://mediarecoveryplugin.com) - Disaster recovery
+- [ACF Copilot](https://www.developry.com/plugins/acf-copilot/) - AI-powered ACF development
 
 #### New Plugins (2025)
 
-- 📸 [Featured Image Plus](https://www.developry.com/plugins/featured-image-plus/) - Extend featured images capabilitie
-- 💾 [Backup Copilot](https://www.developry.com/plugins/backup-copilot/) - Multi-cloud backups
-- 🚀 [LaunchPad](https://www.developry.com/plugins/launchpad-builder/) - Automated WordPress site setup
-- 🔗 [Linkify](https://www.developry.com/plugins/linkify/) - AI-powered internal linking
+- [Featured Image Plus](https://www.developry.com/plugins/featured-image-plus/) - Extend featured images capabilitie
+- [Backup Copilot](https://www.developry.com/plugins/backup-copilot/) - Multi-cloud backups
+- [LaunchPad](https://www.developry.com/plugins/launchpad-builder/) - Automated WordPress site setup
+- [Linkify](https://www.developry.com/plugins/linkify/) - AI-powered internal linking
 
 
 ### WordPress Plugins
@@ -31,10 +31,9 @@ I maintain a suite of WordPress plugins focused on enhancing WordPress functiona
 
 ### Open Source
 
-- 📂 [10+ Free WordPress Plugins](https://www.developry.com/plugins/) - All PRO plugins have a free version to test them out
-- 📂 [20+ Free WordPress Plugins](https://freebieplugins.krasenslavov.com) - Single-file, open-source, free forever
+- [10+ Free WordPress Plugins](https://www.developry.com/downloads/) - All PRO plugins have a free version to test them out
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
@@ -44,17 +43,16 @@ I maintain a suite of WordPress plugins focused on enhancing WordPress functiona
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
-## 📚 Teaching
+## Teaching
 
-- [WP-CLI Mastery](https://wpclimastery.krasenslavov.com) - WordPress automation
-- [Personal Blog](https://krasenslavov.com) - Tutorials & guides
+- [Personal Blog](https://krasenslavov.com) - WordPress, tutorials & guides
 
 ## 📫 Connect
 
-- 💼 [Hire me on Codeable](https://codeable.io/developers/krasen-slavov)
-- 🌐 [All Products](https://www.developry.com)
-- 🐦 [Twitter](https://twitter.com/krasenslavov)
-- 💼 [LinkedIn](https://linkedin.com/in/krasenslavov)
+- [Hire me on Codeable](https://codeable.io/developers/krasen-slavov)
+- [All Products](https://www.developry.com)
+- [Twitter](https://twitter.com/krasenslavov)
+- [LinkedIn](https://linkedin.com/in/krasenslavov)
 
 ---
 
