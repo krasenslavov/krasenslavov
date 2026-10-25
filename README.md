@@ -29,10 +29,6 @@ WordPress plugin developer building tools that save developers time.
 
 I maintain a suite of WordPress plugins focused on enhancing WordPress functionality, including solutions for widget visibility, duplicate content detection, automated tagging, post scheduling, weather integration, custom statuses, team collaboration, and login security monitoring.
 
-### Open Source
-
-- [10+ Free WordPress Plugins](https://www.developry.com/downloads/) - All PRO plugins have a free version to test them out
-
 ## Tech Stack
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
@@ -43,7 +39,7 @@ I maintain a suite of WordPress plugins focused on enhancing WordPress functiona
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
-## Teaching
+## Teaching & sharing my expertise
 
 - [Personal Blog](https://krasenslavov.com) - WordPress, tutorials & guides
 
