@@ -2,8 +2,8 @@
 
 WordPress plugin developer building tools that save developers time.
 
-**Lead WordPress Plugin Developer** at Developry
-**Expert WordPress Consultant** at Codeable
+- **Lead WordPress Plugin Developer** at Developry
+- **Expert WordPress Consultant** at Codeable
 
 ## What I built and stats
 
