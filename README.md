@@ -3,20 +3,22 @@
 Mobile app developer. I design, build and publish apps for iOS and Android.
 
 - **Freelance App Developer** at [SubmarineVert](https://submarinevert.com)
-- **Lead WordPress Plugin Developer** at Developry
+- **Lead WordPress Plugin Developer** at [Developry](https://developry.com)
 - **Expert WordPress Consultant** at Codeable
 
 ## Mobile apps
 
 | App | What it does | Get it |
 | --- | --- | --- |
-| **MintUI Cloud** | Say what you see and get the picture in seconds | [App Store](https://apps.apple.com/us/app/mintui-cloud-ai-images/id6845803637) |
+| **[MintUI Cloud](https://havemint.com/mintui/cloud/)** | Say what you see and get the picture in seconds | [App Store](https://apps.apple.com/us/app/mintui-cloud-ai-images/id6845803637) |
 | **[RaceTale](https://www.racetale.com/)** | Race day photos, clips and cheers in one private story | [App Store](https://apps.apple.com/us/app/racetale-race-day-photos/id6831366203) · [Google Play](https://play.google.com/store/apps/details?id=com.racetale.app) |
 | **[RunnerOutpost](https://www.runneroutpost.com/)** | A private map for running groups | [App Store](https://apps.apple.com/us/app/runneroutpost-run-club-map/id6836665835) · [Google Play](https://play.google.com/store/apps/details?id=com.runneroutpost.app) |
+| **[UltraCalcPal](https://www.ultracalcpal.com/)** | A private map for running groups | [App Store](https://apps.apple.com/us/app/ultracalcpal/id6834878881) · [Google Play](https://play.google.com/store/apps/details?id=com.ultracalcpal.app) |
+
 
 **Have an app idea, a website or a WooCommerce shop?** [Request a quote](https://submarinevert.com)
 
-Open source: [runneroutpost-tools](https://github.com/krasenslavov/runneroutpost-tools) · [racetale-runner-tools](https://github.com/krasenslavov/racetale-runner-tools)
+Open source: [mintui](https://github.com/havemint/MintUI) · [runneroutpost-tools](https://github.com/krasenslavov/runneroutpost-tools) · [racetale-runner-tools](https://github.com/krasenslavov/racetale-runner-tools) · [ultracalcpal-nutrition](https://github.com/krasenslavov/ultracalcpal-nutrition)
 
 ## WordPress
 
