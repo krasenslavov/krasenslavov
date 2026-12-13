@@ -1,49 +1,55 @@
 # Hi, I'm Krasen 👋
 
-WordPress plugin developer building tools that save developers time.
+Mobile app developer. I design, build and publish apps for iOS and Android.
 
+- **Freelance App Developer** at [SubmarineVert](https://submarinevert.com)
 - **Lead WordPress Plugin Developer** at Developry
 - **Expert WordPress Consultant** at Codeable
 
-## What I built and stats
+## Mobile apps
 
-- **17 WordPress Products** used by 150,000+ developers
-- **196,000+ downloads** across all plugins
-- **4.7 ★ average rating** - quality matters
+| App | What it does | Get it |
+| --- | --- | --- |
+| **MintUI Cloud** | Say what you see and get the picture in seconds | [App Store](https://apps.apple.com/us/app/mintui-cloud-ai-images/id6845803637) |
+| **[RaceTale](https://www.racetale.com/)** | Race day photos, clips and cheers in one private story | [App Store](https://apps.apple.com/us/app/racetale-race-day-photos/id6831366203) · [Google Play](https://play.google.com/store/apps/details?id=com.racetale.app) |
+| **[RunnerOutpost](https://www.runneroutpost.com/)** | A private map for running groups | [App Store](https://apps.apple.com/us/app/runneroutpost-run-club-map/id6836665835) · [Google Play](https://play.google.com/store/apps/details?id=com.runneroutpost.app) |
 
-### Featured projects
+**Have an app idea, a website or a WooCommerce shop?** [Request a quote](https://submarinevert.com)
 
-- [Search & Replace for Elementor](https://searchreplaceplugin.com) - Change text, links, images, and buttons across your whole Elementor site in seconds - with a preview before you replace, one-click undo, and automatic backups. Built for Elementor's data, so nothing breaks.
-- [Media Library Recovery](https://mediarecoveryplugin.com) - After a migration, database crash, or site reset, your images are often still in /uploads - WordPress just forgot them. Media Library Recovery finds them and adds them back to your Media Library in bulk.
-- [ACF Copilot](https://www.developry.com/plugins/acf-copilot/) - Preview field changes live, find any field with Ctrl+K, and start from ready-made field groups and code snippets. Pro adds AI field generation and a cleaner for leftover field data.
+Open source: [runneroutpost-tools](https://github.com/krasenslavov/runneroutpost-tools) · [racetale-runner-tools](https://github.com/krasenslavov/racetale-runner-tools)
 
-### WordPress plugins I maitain
+## WordPress
 
-I maintain a suite of WordPress plugins that enhance WordPress functionality, including solutions for widget visibility, duplicate content detection, automated tagging, post scheduling, weather integration, custom statuses, team collaboration, and login security monitoring.
+**17 products** · **150,000+ developers** · **196,000+ downloads** · **4.7 ★ average rating**
 
-## Teaching & sharing my expertise
+- [Search & Replace for Elementor](https://searchreplaceplugin.com) - Change text, links, images and buttons across your whole site, with preview, undo and backups.
+- [Media Library Recovery](https://mediarecoveryplugin.com) - Bring back images that are still in /uploads but missing from the Media Library.
+- [ACF Copilot](https://www.developry.com/plugins/acf-copilot/) - Live field preview, Ctrl+K search, ready-made field groups and AI field generation in Pro.
 
-- [Personal Blog](https://krasenslavov.com) - WordPress, tutorials & guides
+I also maintain plugins for widget visibility, duplicate content, auto tagging, post scheduling, weather, custom statuses, team collaboration and login security.
 
-## Connect with me on socials
+**Services:** plugin development and consulting on [Codeable](https://codeable.io/developers/krasen-slavov) · [all products](https://www.developry.com)
 
-- [Hire me on Codeable](https://codeable.io/developers/krasen-slavov)
-- [All Products](https://www.developry.com)
-- [Twitter/X](https://twitter.com/krasenslavov)
-- [LinkedIn](https://linkedin.com/in/krasenslavov)
-- [Reddit](https://www.reddit.com/user/slavovkrasen/)
+## Tech stack
 
-## Tech stack and tools I use every day
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=flat&logo=capacitor&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=flat&logo=apple&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
----
+## Connect
+
+[SubmarineVert](https://submarinevert.com) · [LinkedIn](https://linkedin.com/in/krasenslavov) · [Blog](https://krasenslavov.com) · [Twitter/X](https://twitter.com/krasenslavov) · [Reddit](https://www.reddit.com/user/slavovkrasen/)
 
 🇧🇬 Based in Bulgaria | Working worldwide 🌍
 
